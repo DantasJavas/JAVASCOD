@@ -1,5 +1,5 @@
-const CACHE="javascod-v4";
-const CORE=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./assets/icon.svg"];
+const CACHE="javascod-v5";
+const CORE=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./assets/icon.svg","./data/creators.json"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });
@@ -11,7 +11,7 @@ self.addEventListener("fetch",event=>{
   const url=new URL(request.url);
   if(request.method!=="GET"||url.origin!==location.origin)return;
   const isAppFile=["/","/index.html","/styles.css","/app.js","/manifest.webmanifest","/assets/icon.svg"].some(path=>url.pathname.endsWith(path));
-  const isData=url.pathname.endsWith("/data/warzone.json");
+  const isData=url.pathname.endsWith("/data/warzone.json")||url.pathname.endsWith("/data/creators.json");
   if(isAppFile||isData){
     event.respondWith(fetch(request,{cache:"no-store"}).then(response=>{
       if(response.ok)caches.open(CACHE).then(cache=>cache.put(request,response.clone()));
