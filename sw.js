@@ -1,4 +1,4 @@
-const CACHE="javascod-v5";
+const CACHE="javascod-v6";
 const CORE=["./","./index.html","./styles.css","./app.js","./manifest.webmanifest","./assets/icon.svg","./data/creators.json"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
