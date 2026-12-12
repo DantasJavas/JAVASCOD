@@ -1,1 +1,108 @@
-{"builds":[{"attachments":[{"name":"FSS Crackdown Heavy Suppressor","slot":"Muzzle"},{"name":"RV-B V2 Light Barrel","slot":"Barrel"},{"name":"EXP U-Turn Light Stock","slot":"Stock"},{"name":"V46 R Assault Grip","slot":"Rear Grip"},{"name":"FSS Angled Grip","slot":"Underbarrel"}],"creator":"N4NOFPS","label":"Rush — N4NOFPS","mode":"rush","rushReason":"Top SMG de curta distância no pós-Reloaded segundo o Nano; substituiu a Striga.","rushScore":null,"shareCode":null,"slug":"vel-46","sourceLabel":"Build de curta distância publicada por N4NOFPS (Nano) em vídeo de 03/12/2026.","sourceUrl":"https://www.instagram.com/reel/DggH7KChxOK/","updatedAt":"2026-12-03"},{"attachments":[{"name":"Locus PX3 Canted","slot":"Optic"},{"name":"FSS IS300 Heavy Suppressor","slot":"Muzzle"},{"name":"Cronen DC-Forge 40 Heavy Barrel","slot":"Barrel"},{"name":"C838 Assault Grip","slot":"Rear Grip"},{"name":"40 Round Mag","slot":"Magazine"}],"creator":"N4NOFPS","label":"Long range — N4NOFPS","mode":"arsenal","note":"100 Round Drum como opção no lugar do 40 Round Mag, a critério do jogador.","shareCode":null,"slug":"axion","sourceLabel":"Build de longa distância publicada por N4NOFPS (Nano) em vídeo de 03/12/2026.","sourceUrl":"https://www.instagram.com/reel/DggH7KChxOK/","updatedAt":"2026-12-03"}],"note":"Builds de criadores verificadas manualmente, com fonte e data registradas. Este arquivo NÃO é sobrescrito pela sincronização automática do feed MetaRadar (data/warzone.json); o app.js o carrega junto com o feed.","updatedAt":"2026-12-07","version":1}
+{
+ "builds": [
+  {
+   "attachments": [
+    {
+     "name": "NIL-RISE 90 Comp",
+     "slot": "Muzzle"
+    },
+    {
+     "name": "40 Round Mag",
+     "slot": "Magazine"
+    },
+    {
+     "name": "Matuzek Fire-Pro",
+     "slot": "Rear Grip"
+    },
+    {
+     "name": "XRK Slight Stock",
+     "slot": "Stock"
+    },
+    {
+     "name": "SZ Gen.6 PEQ",
+     "slot": "Laser"
+    }
+   ],
+   "creator": "Comunidade",
+   "label": "Rush — Meta atual",
+   "mode": "rush",
+   "rushReason": "SMG nº 1 de curta distância no meta da Season 1 Reloaded (buff em 02/12/2026), com TTK de 550 ms de perto.",
+   "rushScore": null,
+   "shareCode": "S01-3MBW3-4W911",
+   "slug": "csg-35",
+   "sourceLabel": "Build de curta distância nº 1 do meta atual (Absolute Meta, 18,9% de uso), verificada em 12/12/2026. Substitui a antiga entrada da Striga: a atribuição ao StolenBR não foi confirmada nas fontes publicadas dele (perfil no codmunity conferido em 12/12/2026, sem build de Striga; última atualização em 12/11/2026). Fonte atualizada em 10/12/2026.",
+   "sourceUrl": "https://codmunity.gg/weapon/mw4/csg-35",
+   "updatedAt": "2026-12-12"
+  },
+  {
+   "attachments": [
+    {
+     "name": "FSS Crackdown Heavy Suppressor",
+     "slot": "Muzzle"
+    },
+    {
+     "name": "RV-B V2 Light Barrel",
+     "slot": "Barrel"
+    },
+    {
+     "name": "EXP U-Turn Light Stock",
+     "slot": "Stock"
+    },
+    {
+     "name": "V46 R Assault Grip",
+     "slot": "Rear Grip"
+    },
+    {
+     "name": "FSS Angled Grip",
+     "slot": "Underbarrel"
+    }
+   ],
+   "creator": "N4NOFPS",
+   "label": "Rush — N4NOFPS",
+   "mode": "rush",
+   "rushReason": "Top SMG de curta distância no pós-Reloaded segundo o Nano; substituiu a Striga.",
+   "rushScore": null,
+   "shareCode": null,
+   "slug": "vel-46",
+   "sourceLabel": "Build de curta distância publicada por N4NOFPS (Nano) em vídeo de 03/12/2026.",
+   "sourceUrl": "https://www.instagram.com/reel/DggH7KChxOK/",
+   "updatedAt": "2026-12-03"
+  },
+  {
+   "attachments": [
+    {
+     "name": "Locus PX3 Canted",
+     "slot": "Optic"
+    },
+    {
+     "name": "FSS IS300 Heavy Suppressor",
+     "slot": "Muzzle"
+    },
+    {
+     "name": "Cronen DC-Forge 40 Heavy Barrel",
+     "slot": "Barrel"
+    },
+    {
+     "name": "C838 Assault Grip",
+     "slot": "Rear Grip"
+    },
+    {
+     "name": "40 Round Mag",
+     "slot": "Magazine"
+    }
+   ],
+   "creator": "N4NOFPS",
+   "label": "Long range — N4NOFPS",
+   "mode": "arsenal",
+   "note": "100 Round Drum como opção no lugar do 40 Round Mag, a critério do jogador.",
+   "shareCode": null,
+   "slug": "axion",
+   "sourceLabel": "Build de longa distância publicada por N4NOFPS (Nano) em vídeo de 03/12/2026.",
+   "sourceUrl": "https://www.instagram.com/reel/DggH7KChxOK/",
+   "updatedAt": "2026-12-03"
+  }
+ ],
+ "note": "Builds verificadas manualmente, com fonte e data registradas (criadores e meta da comunidade). Este arquivo NÃO é sobrescrito pela sincronização automática do feed MetaRadar (data/warzone.json); o app.js o carrega junto com o feed.",
+ "updatedAt": "2026-12-12",
+ "version": 1
+}
