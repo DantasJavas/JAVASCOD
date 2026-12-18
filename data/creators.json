@@ -60,7 +60,7 @@
    "creator": "N4NOFPS",
    "label": "Rush — N4NOFPS",
    "mode": "rush",
-   "rushReason": "Top SMG de curta distância no pós-Reloaded segundo o Nano; substituiu a Striga.",
+   "rushReason": "Build do Nano no pós-Reloaded. A VEL 46 levou nerf em 02/12/2026 e hoje fica atrás de CSG-35 e PPSh-41 de perto, mas segue forte como suporte de sniper (texto conferido em 18/12/2026).",
    "rushScore": null,
    "shareCode": null,
    "slug": "vel-46",
@@ -100,9 +100,43 @@
    "sourceLabel": "Build de longa distância publicada por N4NOFPS (Nano) em vídeo de 03/12/2026.",
    "sourceUrl": "https://www.instagram.com/reel/DggH7KChxOK/",
    "updatedAt": "2026-12-03"
+  },
+  {
+   "attachments": [
+    {
+     "name": "FTAC Silent Recon",
+     "slot": "Muzzle"
+    },
+    {
+     "name": "Hanbit RDR-Tiger 50",
+     "slot": "Barrel"
+    },
+    {
+     "name": "53 Round Mag",
+     "slot": "Magazine"
+    },
+    {
+     "name": "MT-L5 Jinhwa",
+     "slot": "Stock"
+    },
+    {
+     "name": "Schlager Visiv-5",
+     "slot": "Laser"
+    }
+   ],
+   "creator": "Comunidade",
+   "label": "Rush — Meta atual",
+   "mode": "rush",
+   "rushReason": "SMG nº 2 de curta distância no meta da Season 1 Reloaded (buff em 02/12/2026 em alcance, ADS e recuo), com TTK de 578 ms de perto e 53 projéteis por carregador — mais calma de controlar que a CSG-35.",
+   "rushScore": null,
+   "shareCode": "S05-3LZ4W-1YY11",
+   "slug": "ppsh-41",
+   "sourceLabel": "Build de curta distância nº 2 do meta atual (Absolute Meta, 9,49% de uso), conferida em 18/12/2026 em duas fontes que concordam nos 5 attachments: codmunity (atualizada em 16/12/2026) e MetaRadar (17/12/2026).",
+   "sourceUrl": "https://codmunity.gg/weapon/mw4/ppsh-41",
+   "updatedAt": "2026-12-18"
   }
  ],
  "note": "Builds verificadas manualmente, com fonte e data registradas (criadores e meta da comunidade). Este arquivo NÃO é sobrescrito pela sincronização automática do feed MetaRadar (data/warzone.json); o app.js o carrega junto com o feed.",
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-18",
  "version": 1
 }
